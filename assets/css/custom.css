@@ -1,0 +1,523 @@
+/*
+	custom.css — Jade POMET
+	Personnalisation du template Massively (HTML5 UP) SANS modifier main.css.
+	Ce fichier est chargé APRÈS main.css : pour revenir au design d'origine,
+	il suffit de retirer la ligne <link ... custom.css> des pages.
+
+	Palette reprise de la vidéo de présentation :
+		crème      #f7f3eb   (fond)
+		vert       #5f755b   (accent, barre et cercle de la vidéo)
+		vert foncé #3c4a3c   (titres et texte)
+*/
+
+/* ---------- 1. Couleurs : fond et arrière-plan ---------- */
+
+body { background-color: #2a352b; }
+
+/* Voile vert foncé par-dessus l'image de fond du template (l'image reste la même) */
+#wrapper > .bg {
+	background-color: #2f3b30;
+	background-image: url("../../images/overlay.png"), linear-gradient(0deg, rgba(34, 48, 38, 0.62), rgba(34, 48, 38, 0.62)), url("../../images/bg.jpg");
+}
+
+/* ---------- 2. Couleurs : reprise des règles du template (couleurs seulement) ---------- */
+
+body {
+	background-color: #2a352b;
+}
+body {
+	color: #3c4a3c;
+}
+input, select, textarea {
+	color: #3c4a3c;
+}
+a {
+	color: #3c4a3c;
+	border-bottom-color: rgba(60, 74, 60, 0.5);
+}
+a:hover {
+	color: #5f755b !important;
+}
+strong, b {
+	color: #3c4a3c;
+}
+h1, h2, h3, h4, h5, h6 {
+	color: #3c4a3c;
+}
+blockquote {
+	border-left-color: #e6e0d2;
+}
+code {
+	background: rgba(95, 117, 91, 0.10);
+	border-color: #e6e0d2;
+}
+hr {
+	border-bottom-color: #e6e0d2;
+}
+.box {
+	border-color: #e6e0d2;
+}
+input[type="submit"],
+	input[type="reset"],
+	input[type="button"],
+	button,
+	.button {
+	box-shadow: inset 0 0 0 2px #3c4a3c;
+	color: #3c4a3c !important;
+}
+input[type="submit"]:hover,
+		input[type="reset"]:hover,
+		input[type="button"]:hover,
+		button:hover,
+		.button:hover {
+	box-shadow: inset 0 0 0 2px #5f755b;
+	color: #5f755b !important;
+}
+input[type="submit"].primary,
+		input[type="reset"].primary,
+		input[type="button"].primary,
+		button.primary,
+		.button.primary {
+	background-color: #3c4a3c;
+}
+input[type="submit"].primary:hover,
+			input[type="reset"].primary:hover,
+			input[type="button"].primary:hover,
+			button.primary:hover,
+			.button.primary:hover {
+	background-color: #5f755b;
+}
+label {
+	color: #3c4a3c;
+}
+input[type="text"],
+	input[type="password"],
+	input[type="email"],
+	select,
+	textarea {
+	border-color: #e6e0d2;
+}
+input[type="text"]:focus,
+		input[type="password"]:focus,
+		input[type="email"]:focus,
+		select:focus,
+		textarea:focus {
+	border-color: #5f755b;
+}
+select option {
+	background-color: #f7f3eb;
+	color: #3c4a3c;
+}
+.select-wrapper:before {
+	color: #e6e0d2;
+}
+input[type="checkbox"] + label,
+	input[type="radio"] + label {
+	color: #3c4a3c;
+}
+input[type="checkbox"] + label:before,
+		input[type="radio"] + label:before {
+	border-color: #e6e0d2;
+}
+input[type="checkbox"]:checked + label:before,
+	input[type="radio"]:checked + label:before {
+	background-color: #3c4a3c;
+	border-color: #3c4a3c;
+}
+input[type="checkbox"]:focus + label:before,
+	input[type="radio"]:focus + label:before {
+	border-color: #5f755b;
+}
+::-webkit-input-placeholder {
+	color: #747669 !important;
+}
+:-moz-placeholder {
+	color: #747669 !important;
+}
+::-moz-placeholder {
+	color: #747669 !important;
+}
+:-ms-input-placeholder {
+	color: #747669 !important;
+}
+.formerize-placeholder {
+	color: #747669 !important;
+}
+ul.divided li {
+	border-top-color: #e6e0d2;
+}
+ul.icons li a.icon:hover:before {
+	color: #5f755b;
+}
+ul.icons.alt li .icon:before {
+	box-shadow: inset 0 0 0 2px #e6e0d2;
+}
+ul.icons.alt li a.icon:hover:before {
+	box-shadow: inset 0 0 0 2px #5f755b;
+}
+header.major .date:before, header.major .date:after {
+	border-top-color: #e6e0d2;
+}
+table tbody tr {
+	border-color: #e6e0d2;
+}
+table tbody tr:nth-child(2n + 1) {
+	background-color: rgba(95, 117, 91, 0.10);
+}
+table th {
+	color: #3c4a3c;
+}
+table thead {
+	border-bottom-color: #e6e0d2;
+}
+table tfoot {
+	border-top-color: #e6e0d2;
+}
+table.alt tbody tr td {
+	border-color: #e6e0d2;
+}
+.pagination a, .pagination span {
+	border-color: #e6e0d2;
+}
+.pagination a {
+	color: #3c4a3c !important;
+}
+.pagination a:hover {
+	color: #5f755b !important;
+	border-color: #5f755b;
+}
+.pagination a:hover + a,
+			.pagination a:hover + span {
+	border-left-color: #5f755b;
+}
+.pagination a.active {
+	background-color: #e6e0d2;
+}
+.pagination span {
+	color: #e6e0d2;
+}
+#wrapper > .bg {
+	background-color: #3c4a3c;
+}
+#wrapper.fade-in:before {
+	background: #2a352b;
+}
+#intro a:hover {
+	color: #b5c9b0 !important;
+}
+#intro input[type="submit"]:hover,
+			#intro input[type="reset"]:hover,
+			#intro input[type="button"]:hover,
+			#intro button:hover,
+			#intro .button:hover {
+	box-shadow: inset 0 0 0 2px #b5c9b0;
+	color: #b5c9b0 !important;
+}
+#intro input[type="submit"].primary,
+			#intro input[type="reset"].primary,
+			#intro input[type="button"].primary,
+			#intro button.primary,
+			#intro .button.primary {
+	color: #2a352b !important;
+}
+#intro input[type="submit"].primary:hover,
+				#intro input[type="reset"].primary:hover,
+				#intro input[type="button"].primary:hover,
+				#intro button.primary:hover,
+				#intro .button.primary:hover {
+	background-color: #b5c9b0;
+}
+#header a:hover {
+	color: #b5c9b0 !important;
+}
+#header .logo:hover {
+	border-color: #b5c9b0 !important;
+	color: #b5c9b0 !important;
+}
+#nav ul.icons li a.icon:hover:before {
+	color: #b5c9b0;
+}
+#nav ul.icons.alt li a.icon:hover:before {
+	box-shadow: inset 0 0 0 2px #b5c9b0;
+}
+#nav a:hover {
+	color: #b5c9b0 !important;
+}
+#nav ul.links li.active a {
+	color: #2a352b;
+}
+#nav ul.links li.active a:hover {
+	color: #b5c9b0 !important;
+}
+#main {
+	background-color: #f7f3eb;
+}
+#main > * {
+	border-top: solid 2px #e6e0d2;
+}
+#main > .posts > article {
+	border-color: #e6e0d2;
+}
+#footer {
+	color: #66695d;
+	background-color: #efe9dc;
+	color: #747669;
+}
+#footer input, #footer select, #footer textarea {
+	color: #66695d;
+}
+#footer a {
+	color: #66695d;
+	border-bottom-color: rgba(102, 105, 93, 0.5);
+}
+#footer a:hover {
+	color: #5f755b !important;
+}
+#footer strong, #footer b {
+	color: #66695d;
+}
+#footer h1, #footer h2, #footer h3, #footer h4, #footer h5, #footer h6 {
+	color: #66695d;
+}
+#footer blockquote {
+	border-left-color: #dcd5c4;
+}
+#footer code {
+	background: rgba(95, 117, 91, 0.12);
+	border-color: #dcd5c4;
+}
+#footer hr {
+	border-bottom-color: #dcd5c4;
+}
+#footer .box {
+	border-color: #dcd5c4;
+}
+#footer input[type="submit"],
+		#footer input[type="reset"],
+		#footer input[type="button"],
+		#footer button,
+		#footer .button {
+	box-shadow: inset 0 0 0 2px #66695d;
+	color: #66695d !important;
+}
+#footer input[type="submit"]:hover,
+			#footer input[type="reset"]:hover,
+			#footer input[type="button"]:hover,
+			#footer button:hover,
+			#footer .button:hover {
+	box-shadow: inset 0 0 0 2px #5f755b;
+	color: #5f755b !important;
+}
+#footer input[type="submit"].primary,
+			#footer input[type="reset"].primary,
+			#footer input[type="button"].primary,
+			#footer button.primary,
+			#footer .button.primary {
+	background-color: #66695d;
+	color: #efe9dc !important;
+}
+#footer input[type="submit"].primary:hover,
+				#footer input[type="reset"].primary:hover,
+				#footer input[type="button"].primary:hover,
+				#footer button.primary:hover,
+				#footer .button.primary:hover {
+	background-color: #5f755b;
+}
+#footer label {
+	color: #66695d;
+}
+#footer input[type="text"],
+		#footer input[type="password"],
+		#footer input[type="email"],
+		#footer select,
+		#footer textarea {
+	border-color: #dcd5c4;
+}
+#footer input[type="text"]:focus,
+			#footer input[type="password"]:focus,
+			#footer input[type="email"]:focus,
+			#footer select:focus,
+			#footer textarea:focus {
+	border-color: #5f755b;
+}
+#footer select option {
+	background-color: #efe9dc;
+	color: #66695d;
+}
+#footer .select-wrapper:before {
+	color: #dcd5c4;
+}
+#footer input[type="checkbox"] + label,
+		#footer input[type="radio"] + label {
+	color: #66695d;
+}
+#footer input[type="checkbox"] + label:before,
+			#footer input[type="radio"] + label:before {
+	border-color: #dcd5c4;
+}
+#footer input[type="checkbox"]:checked + label:before,
+		#footer input[type="radio"]:checked + label:before {
+	background-color: #66695d;
+	border-color: #66695d;
+	color: #efe9dc;
+}
+#footer input[type="checkbox"]:focus + label:before,
+		#footer input[type="radio"]:focus + label:before {
+	border-color: #5f755b;
+}
+#footer ::-webkit-input-placeholder {
+	color: #a9aa9c !important;
+}
+#footer :-moz-placeholder {
+	color: #a9aa9c !important;
+}
+#footer ::-moz-placeholder {
+	color: #a9aa9c !important;
+}
+#footer :-ms-input-placeholder {
+	color: #a9aa9c !important;
+}
+#footer .formerize-placeholder {
+	color: #a9aa9c !important;
+}
+#footer ul.divided li {
+	border-top-color: #dcd5c4;
+}
+#footer ul.icons li a.icon:hover:before {
+	color: #5f755b;
+}
+#footer ul.icons.alt li .icon:before {
+	box-shadow: inset 0 0 0 2px #dcd5c4;
+}
+#footer ul.icons.alt li a.icon:hover:before {
+	box-shadow: inset 0 0 0 2px #5f755b;
+}
+#footer header.major .date:before, #footer header.major .date:after {
+	border-top-color: #dcd5c4;
+}
+#footer table tbody tr {
+	border-color: #dcd5c4;
+}
+#footer table tbody tr:nth-child(2n + 1) {
+	background-color: rgba(95, 117, 91, 0.12);
+}
+#footer table th {
+	color: #66695d;
+}
+#footer table thead {
+	border-bottom-color: #dcd5c4;
+}
+#footer table tfoot {
+	border-top-color: #dcd5c4;
+}
+#footer table.alt tbody tr td {
+	border-color: #dcd5c4;
+}
+#footer .pagination a, #footer .pagination span {
+	border-color: #dcd5c4;
+}
+#footer .pagination a {
+	color: #66695d !important;
+}
+#footer .pagination a:hover {
+	color: #5f755b !important;
+	border-color: #5f755b;
+}
+#footer .pagination a:hover + a,
+				#footer .pagination a:hover + span {
+	border-left-color: #5f755b;
+}
+#footer .pagination a.active {
+	background-color: #dcd5c4;
+}
+#footer .pagination span {
+	color: #dcd5c4;
+}
+#footer > section {
+	border-left: solid 2px #dcd5c4;
+}
+#footer > section.split > section {
+	border-top: solid 2px #dcd5c4;
+}
+@media screen and (max-width: 980px) {
+	#footer > section {
+		border-top: solid 2px #dcd5c4;
+	}
+}
+#copyright a:hover {
+	color: #b5c9b0 !important;
+}
+#navPanelToggle.alt {
+	box-shadow: 0 0.125rem 0.75rem 0 rgba(42, 53, 43, 0.25);
+	color: #3c4a3c;
+}
+#navPanelToggle.alt:hover {
+	background-color: #f7f3eb;
+}
+#navPanel {
+	background: #f7f3eb;
+	color: #3c4a3c;
+}
+#navPanel .links li {
+	border-top: solid 2px #e6e0d2;
+}
+#navPanel .close {
+	color: #747669;
+}
+#navPanel .close:hover {
+	color: #3c4a3c;
+}
+
+/* ---------- 3. Images : même taille partout ---------- */
+
+/* Portfolio uniquement (section.posts.portfolio) : toutes les images ont exactement la même taille,
+   même hauteur que la vidéo. Les images sont recadrées pour remplir le cadre. */
+#main > .posts.portfolio > article .image.fit img {
+	width: 100%;
+	height: 400px;
+	object-fit: cover;
+	object-position: center top;
+}
+
+/* Page « Plus sur moi » : toutes les photos au même format (carré, recadrage centré) */
+.post .image.main {
+	width: 260px;
+	max-width: 100%;
+	margin: 1.5rem 0 2rem 0;
+}
+.post .image.main img {
+	width: 260px;
+	max-width: 100%;
+	height: 260px;
+	object-fit: cover;
+}
+
+/* Portfolio : la vidéo est dans un cadre de la même taille que les images.
+   Le format de la vidéo n'est pas modifié (object-fit: contain) : des bandes foncées
+   apparaissent autour si son format diffère du cadre. */
+#main > .posts.portfolio > article video {
+	display: block;
+	width: 100%;
+	height: 400px;
+	margin: 2.5rem 0;
+	object-fit: contain;
+	background-color: #2a352b;
+}
+
+/* Petit écran : images et vidéo un peu moins hautes */
+@media screen and (max-width: 736px) {
+	#main > .posts.portfolio > article .image.fit img,
+	#main > .posts.portfolio > article video {
+		height: 260px;
+	}
+}
+
+/* ---------- 4. Accueil : boutons « En savoir plus » alignés en bas des deux cartes ---------- */
+
+#main > .posts.accueil > article {
+	display: flex;
+	flex-direction: column;
+}
+#main > .posts.accueil > article > .actions {
+	margin-top: auto;
+}
